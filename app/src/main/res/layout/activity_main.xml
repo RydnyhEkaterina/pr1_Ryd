@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/blue"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="210dp"
+        android:layout_height="56dp"
+        android:text="@string/naz1"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        android:layout_marginLeft="76dp" />
+
+    <ImageView
+        android:layout_width="240dp"
+        android:layout_height="210dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="24dp"
+        android:src="@drawable/contract" />
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="1"
+        android:layout_marginTop="32dp">
+
+        <TableRow>
+            <EditText
+                android:layout_width="370dp"
+                android:layout_height="wrap_content"
+                android:hint="@string/login"
+                android:padding="12dp"
+                android:background="@drawable/group"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:inputType="text"
+                android:layout_marginBottom="16dp"
+                android:layout_marginTop="55dp"
+
+                />
+        </TableRow>
+
+        <TableRow>
+            <EditText
+                android:layout_width="320dp"
+                android:layout_height="wrap_content"
+                android:hint="@string/pass"
+                android:padding="12dp"
+                android:background="@drawable/group"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:inputType="textPassword"
+                android:layout_marginBottom="24dp"
+                android:layout_marginTop="10dp"
+                />
+        </TableRow>
+
+        <TableRow>
+            <androidx.appcompat.widget.AppCompatButton
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/but1"
+                android:background="@drawable/but"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:layout_gravity="center"
+                android:textAllCaps="false"
+                android:padding="12dp"
+                />
+        </TableRow>
+    </TableLayout>
+</LinearLayout>

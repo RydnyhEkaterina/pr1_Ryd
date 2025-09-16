@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/blue"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="166dp"
+        android:layout_height="wrap_content"
+        android:text="@string/naz2"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        android:layout_marginLeft="92dp"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/vvod"
+        android:padding="12dp"
+        android:background="@drawable/group"
+        android:textColor="#818181"
+        android:textSize="18dp"
+        android:inputType="numberDecimal"
+        android:layout_marginTop="138dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp">
+
+        <TextView
+            android:layout_width="145dp"
+            android:layout_height="wrap_content"
+            android:text="Из"
+            android:textColor="#FFFFFF"
+            android:textSize="18dp"
+            android:layout_marginEnd="8dp"
+           />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="В"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:layout_marginLeft="30dp"
+          />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp">
+
+        <TextView
+            android:layout_width="155dp"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:text="@string/bait"
+            android:background="@drawable/group"
+            android:textColor="#818181"
+            android:textSize="18dp"
+            android:layout_marginTop="8dp"
+           />
+
+        <TextView
+            android:layout_width="190dp"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:text="@string/kilob"
+            android:background="@drawable/group"
+            android:textColor="#818181"
+            android:textSize="18dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginLeft="33dp"
+            />
+
+    </LinearLayout>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:text="@string/rez"
+        android:background="@drawable/group"
+        android:textColor="#818181"
+        android:textSize="18dp"
+        android:inputType="textNoSuggestions"
+        android:layout_marginTop="21dp"
+      />
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/but2"
+        android:textColor="@color/white"
+        android:background="@drawable/but"
+        android:layout_gravity="center"
+        android:layout_marginTop="162dp"
+        android:textSize="18sp"
+        android:padding="12dp"
+        android:textAllCaps="false"
+        />
+
+</LinearLayout>

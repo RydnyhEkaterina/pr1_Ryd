@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">RydnyhEY_PR-31_02</string>
+    <string name="naz1">Конвертер единиц информации</string>
+    <string name="login">Введите логин</string>
+    <string name="pass">Введите пароль</string>
+    <string name="but1">Начать</string>
+    <string name="naz2">Выбор единиц информации</string>
+    <string name="vvod">Введите число</string>
+    <string name="bait">Байт</string>
+    <string name="kilob">Килобайт</string>
+    <string name="rez">Результат</string>
+    <string name="but2">Вычислить</string>
+    <string name="naz3">Конвертер единиц информации</string>
+    <string name="zag">Введенное число</string>
+    <string name="but3">Регистрация</string>
+</resources>
